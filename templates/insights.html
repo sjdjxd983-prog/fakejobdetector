@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Insights</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav>
+<h2>AI Job Detector</h2>
+<div>
+<a href="/">Home</a>
+<a href="/howto">How to Use</a>
+<a href="/insights">Insights</a>
+</div>
+</nav>
+
+<div class="container fade">
+
+<h1>Insights</h1>
+
+<h2 style="color:lightgreen;">Genuine Websites</h2>
+{% for site in genuine %}
+<div class="review green">{{site}}</div>
+{% endfor %}
+
+<h2 style="color:red;">Fake Websites</h2>
+{% for site in fake %}
+<div class="review red">{{site}}</div>
+{% endfor %}
+
+</div>
+
+</body>
+</html>

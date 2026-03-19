@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Job Detector</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav>
+<h2>AI Job Detector</h2>
+<div>
+<a href="/">Home</a>
+<a href="/howto">How to Use</a>
+<a href="/insights">Insights</a>
+</div>
+</nav>
+
+<div class="container fade">
+
+<h1>Detect Fake Job Instantly</h1>
+
+<form id="urlForm">
+<input name="url" placeholder="Paste job URL..." required>
+<button>Analyze</button>
+</form>
+
+<div id="loader" class="loader"></div>
+
+<div id="result" class="card hidden">
+<h2 id="prediction"></h2>
+<p id="risk"></p>
+<p id="percent"></p>
+<ul id="reasons"></ul>
+</div>
+
+<h2>User Reviews</h2>
+
+<div id="reviewList">
+{% for r in reviews %}
+<div class="review">
+<b>{{r.name}}</b>
+<p>{{r.text}}</p>
+</div>
+{% endfor %}
+</div>
+
+<input id="name" placeholder="Your name">
+<textarea id="reviewText" placeholder="Write your review"></textarea>
+<button onclick="addReview()">Submit Review</button>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
